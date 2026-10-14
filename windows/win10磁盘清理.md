@@ -77,20 +77,23 @@ C:\Users\Admin\AppData\Local\Google
 ![](assets/win10磁盘清理/file-20261014181118666.png)
 
 chrome 不处理，删除旧版本的Androidstudio（查看当前使用版本）
+旧版本全删，保留今年的版本
 
 ### 6.2 JetBrains
 C:\Users\Admin\AppData\Local\JetBrains
 ![](assets/win10磁盘清理/file-20261014182045095.png)
-清理旧版本软件
+旧版本全删，保留今年的版本
 
 ## 7. C:\Users\Admin\AppData\Roaming
 
 ### 7.1 JetBrains
 C:\Users\Admin\AppData\Roaming\JetBrains
 ![](assets/win10磁盘清理/file-20261014182433958.png)
-这里是软件的配置文件，删除旧版本的不用的
+这里是软件的配置文件，旧版本全删，保留今年的版本
 
 
 ### 7.2 Google
 C:\Users\Admin\AppData\Roaming\Google
 
+![](assets/win10磁盘清理/file-20261014182803215.png)
+旧版本全删，保留今年的版本
