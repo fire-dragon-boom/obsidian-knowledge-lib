@@ -9,8 +9,10 @@ Windows+X，再按两次U键：关闭电脑。
 # WIN + R
 ```text
 1. 打开系统属性窗口，可以配置环境变量
-sysdm.cpl
+   sysdm.cpl
 
+2. 应用开机启动目录
+   shell:startup
 
 
 
