@@ -98,6 +98,13 @@ pnpm rm -g rimraf
 
 # Rust
 
+## win
+使用rustup安装
+
+### 配置路径
+在系统环境变量里配置`RUSTUP_HOME` 和 `CARGO_HOME`
+- .cargo: 存放依赖包
+- .rustup: 目录存放的是 **Rust 工具链本身**（如编译器 `rustc`、标准库、文档等）
 
 # Go
 
