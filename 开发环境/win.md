@@ -98,15 +98,15 @@ pnpm rm -g rimraf
 
 # Rust
 
-## win
+
 使用rustup安装
 
-### 配置路径
+## 配置路径
 在系统环境变量里配置`RUSTUP_HOME` 和 `CARGO_HOME`
 - .cargo: 存放依赖包
 - .rustup: 目录存放的是 **Rust 工具链本身**（如编译器 `rustc`、标准库、文档等）
 
-### 更新
+## 更新
 
 要更新 Rust，在终端执行以下命令即可更新：
 
@@ -114,7 +114,7 @@ pnpm rm -g rimraf
 rustup update
 ```
 
-### 卸载
+## 卸载
 
 要卸载 Rust 和 `rustup`，在终端执行以下命令即可卸载：
 
@@ -123,3 +123,22 @@ rustup self uninstall
 ```
 # Go
 
+[官网](https://golang.google.cn/dl/)下载msi安装包，下一步安装法
+**验证**
+```bash
+go version
+go env
+```
+**配置依赖包下载位置**
+实际上是配置go环境变量`GOMODCACHE`
+```bash
+go env -w GOMODCACHE=F:\ProgramData\devlib\go
+
+go env GOMODCACHE
+```
+## 更新
+使用winget方式更新
+
+```bash
+winget upgrade GoLang.Go
+```
