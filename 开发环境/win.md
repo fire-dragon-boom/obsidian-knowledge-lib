@@ -142,3 +142,9 @@ go env GOMODCACHE
 ```bash
 winget upgrade GoLang.Go
 ```
+
+
+# gradle
+## gradle wrapper
+设置发行版和依赖包的下载位置：
+通过设置环境变量
