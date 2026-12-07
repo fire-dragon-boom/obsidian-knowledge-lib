@@ -106,5 +106,20 @@ pnpm rm -g rimraf
 - .cargo: 存放依赖包
 - .rustup: 目录存放的是 **Rust 工具链本身**（如编译器 `rustc`、标准库、文档等）
 
+### 更新
+
+要更新 Rust，在终端执行以下命令即可更新：
+
+``` bash
+rustup update
+```
+
+### 卸载
+
+要卸载 Rust 和 `rustup`，在终端执行以下命令即可卸载：
+
+```bash
+rustup self uninstall
+```
 # Go
 
