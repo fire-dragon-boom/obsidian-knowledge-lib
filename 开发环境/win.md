@@ -147,4 +147,4 @@ winget upgrade GoLang.Go
 # gradle
 ## gradle wrapper
 设置发行版和依赖包的下载位置：
-通过设置环境变量
+通过设置系统环境变量`GRADLE_USER_HOME`
